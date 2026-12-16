@@ -1,95 +1,27 @@
-# 🌤️ 3D Weather Dashboard
+# 3D Weather Dashboard
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white)](https://3d-weather-dashboard.netlify.app)
-![HTML](https://img.shields.io/badge/HTML5-Structure-orange?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS3-Styling-blue?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-Logic-yellow?style=for-the-badge&logo=javascript)
+**City forecasts and animated weather** · [Achraf Chibane](https://github.com/achrafdev89)
 
-A **modern 3D-inspired weather dashboard** built with **HTML, CSS, and JavaScript**.  
-It provides **real-time weather data**, **hourly forecasts**, and **dynamic animated weather effects** inspired by modern weather applications.
+Search for a city to see current conditions, an hourly forecast, and the next five days. The animated sky changes with the weather, and recent searches stay in your browser.
 
----
+[**Open live app**](https://3d-weather-dashboard.netlify.app) · [Watch walkthrough](https://raw.githubusercontent.com/achrafdev89/weather-dashboard/main/screenshots/demo.gif) · [Screenshots](#screenshots)
 
-## 🚀 Live Demo
+JavaScript · HTML · CSS · Open-Meteo · Netlify
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-00C853?style=for-the-badge&logo=netlify&logoColor=white)](https://3d-weather-dashboard.netlify.app)
+## Demo
 
----
+Search for Phoenix, switch between Celsius and Fahrenheit, then check the hourly forecast and sunset time.
 
-## 🖼️ Project Preview
+[![Animated 3D Weather Dashboard walkthrough](screenshots/demo.gif)](https://raw.githubusercontent.com/achrafdev89/weather-dashboard/main/screenshots/demo.gif)
 
-<a href="https://3d-weather-dashboard.netlify.app" target="_blank">
-  <img src="./screenshots/demo.gif" alt="3D Weather Dashboard Demo" width="100%" />
-</a>
+## Screenshots
 
-<p align="center">
-  Click the GIF above to open the live app.
-</p>
----
+<table>
+<tr><td width="50%" valign="top"><strong>Current conditions</strong><br/><a href="screenshots/home.png"><img width="100%" src="screenshots/home.png" alt="3D Weather Dashboard — Current conditions"/></a></td><td width="50%" valign="top"><strong>Forecast</strong><br/><a href="screenshots/forecast.png"><img width="100%" src="screenshots/forecast.png" alt="3D Weather Dashboard — Forecast"/></a></td></tr>
+<tr><td width="50%" valign="top"><strong>Mobile layout</strong><br/><a href="screenshots/mobile.png"><img width="46%" src="screenshots/mobile.png" alt="3D Weather Dashboard — Mobile layout"/></a></td></tr>
+</table>
 
-## 📸 Screenshots
-
-### Home Screen
-![Home Screen](./screenshots/home.png)
-
-### Forecast View
-![Forecast View](./screenshots/forecast.png)
-
-### Mobile View
-![Mobile View](./screenshots/mobile.png)
-
-# ✨ Features
-
-🔎 **City Search**
-
-Search weather conditions for any city in the world.
-
-🌡️ **Current Weather**
-
-Displays:
-
-- temperature
-- weather condition
-- wind speed
-- humidity
-- feels-like temperature
-
-📅 **5-Day Forecast**
-
-Displays the upcoming weather predictions.
-
-🕒 **Hourly Forecast**
-
-Scrollable hourly temperature forecast.
-
-🌅 **Sunrise & Sunset**
-
-Shows sunrise and sunset times for the selected city.
-
-☁️ **Animated Weather Effects**
-
-Dynamic visuals based on weather conditions:
-
-- moving clouds
-- falling rain
-- lightning flashes
-- dynamic sky background
-
-♻️ **Recent Search History**
-
-Stores recently searched cities using **Local Storage**.
-
-🌍 **Temperature Toggle**
-
-Switch between **Celsius and Fahrenheit**.
-
-🌙 **Dark / Light Mode**
-
-Toggle between themes.
-
----
-
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 | Technology | Purpose |
 |------------|--------|
@@ -103,7 +35,7 @@ Toggle between themes.
 ---
 
 
-# 📂 Project Structure
+## 📂 Project Structure
 
 ```
 3d-weather-dashboard
@@ -122,7 +54,7 @@ Toggle between themes.
 
 ---
 
-# 🚀 Getting Started
+## 🚀 Getting Started
 
 Clone the repository
 
@@ -144,7 +76,7 @@ For development, it is recommended to use **VS Code Live Server**.
 
 ---
 
-# 💡 What I Learned
+## 💡 What I Learned
 
 This project helped me practice:
 
@@ -157,7 +89,7 @@ This project helped me practice:
 
 ---
 
-# 🔮 Future Improvements
+## 🔮 Future Improvements
 
 Planned upgrades:
 
@@ -169,21 +101,3 @@ Planned upgrades:
 - 📱 Progressive Web App (PWA)
 
 ---
-
-# 👨‍💻 Author
-
-**Achraf Chibane**
-
-Junior Front-End Developer
-
-GitHub  
-https://github.com/achrafdev89
-
-LinkedIn  
-https://linkedin.com/in/achraf-chibane
-
----
-
-# ⭐ Support
-
-If you like this project, consider giving it a **star ⭐ on GitHub**.

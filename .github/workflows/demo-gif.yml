@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   demo-gif:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout repo
@@ -21,8 +21,8 @@ jobs:
         with:
           node-version: 20
 
-      - name: Setup FFmpeg
-        uses: FedericoCarboni/setup-ffmpeg@v3
+      - name: Verify FFmpeg
+        run: ffmpeg -version
 
       - name: Install dependencies
         run: npm install
